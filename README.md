@@ -133,7 +133,6 @@ I'm always open to discussing **ML/AI projects, internship opportunities, or hac
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhanu-prakash-akkireddi-970730315/)
-[![LeetCode](https://img.shields.io/badge/Solve_with_me_on_LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/bhanuakkireddi/)
 
 </div>
 
