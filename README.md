@@ -13,15 +13,25 @@
 <!-- SECTION B: ABOUT ME -->
 ## 🧠 About Me
 
-I'm **Bhanu Prakash Akkireddi**, an Electrical and Computer Engineering student at **Amrita Vishwa Vidyapeetham (Amritapuri)** with a GPA of **8.72/10**, obsessed with building AI systems that solve real-world problems — not just notebook demos.
+I'm Bhanu Prakash Akkireddi, a B.Tech student at Amrita Vishwa Vidyapeetham (Amritapuri), graduating in 2028, with a CGPA of 8.72/10.
 
-Actively targeting **ML/AI Engineering roles at Big Tech** (Amazon, Google, Microsoft) and building a portfolio that reflects that ambition.
+I enjoy building backend software that works in the real world, not just in demos.
 
-- 🏗️ **Currently building:** [GigShield](https://github.com/Bhanu101465) — AI-powered parametric income insurance for India's gig delivery workers, with a 2-of-3 corroboration engine for fraud prevention and weather/AQI-based automatic triggers
-- 🤖 **Also shipped:** Multi-agent Restaurant Booking AI & Smart Attendance System (face recognition with KNN & Decision Tree classifiers)
-- 🧩 **Grinding LeetCode daily** — sliding window, two-pointer & beyond → [bhanuakkireddi](https://leetcode.com/u/bhanuakkireddi/)
-- 🏆 **Hackathon builder** — GigShield originated at Guidewire DEVTrails 2026
-- ☕ **Debugging fuel:** strong filter coffee and Stack Overflow at 2 AM
+🎯 Looking for: SDE internships for Summer 2027
+
+🛡️ Injection-Resistant Inbox Agent (Nebius × NVIDIA Global AI Hackathon)
+Backend built in Python, FastAPI and PostgreSQL. Cut attack success from 13/15 to 0/15 in real-model tests. Clean OOP design, 264 automated tests.
+
+🌧️ RainPay (PayPal AI Hackathon)
+FastAPI app with PayPal Orders and Payouts APIs (sandbox demo) that protects gig workers from rain income loss.
+
+🧩 LeetCode: Solving Problems consistently
+
+🛠️ Skills: C++, Python, Data Structures & Algorithms, OOP, Operating Systems, SQL, PostgreSQL, FastAPI, REST APIs, Git
+
+☁️ AWS Cloud Practitioner certified
+
+If you are hiring SDE interns, let's connect!
 
 ---
 
@@ -65,7 +75,6 @@ Actively targeting **ML/AI Engineering roles at Big Tech** (Amazon, Google, Micr
 ## 🌐 Find Me Online
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhanu-prakash-akkireddi-970730315/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/bhanuakkireddi/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bhanu101465)
 
 ---
