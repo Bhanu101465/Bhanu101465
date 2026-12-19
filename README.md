@@ -5,7 +5,7 @@
 
 <!-- SECTION A: ANIMATED HEADER -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=Hey+there!+I'm+Bhanu+%F0%9F%91%8B;ML+%2F+AI+Engineer+in+the+Making+%F0%9F%A4%96;B.Tech+%40+Amrita+Vishwa+Vidyapeetham;Building+AI+that+actually+matters+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=Hey+there!+I'm+Bhanu+%F0%9F%91%8B;Software+Engineer+in+the+Making+%F0%9F%92%BB;B.Tech+%40+Amrita+Vishwa+Vidyapeetham;Building+backend+systems+that+work+%F0%9F%9A%80" alt="Typing SVG" />
 </div>
 
 ---
@@ -17,17 +17,17 @@ I'm Bhanu Prakash Akkireddi, a B.Tech student at Amrita Vishwa Vidyapeetham (Amr
 
 I enjoy building backend software that works in the real world, not just in demos.
 
-🎯 Looking for: SDE internships for Summer 2027
+🎯 **Looking for:** SDE internships for Summer 2027
 
-🛡️ Injection-Resistant Inbox Agent (Nebius × NVIDIA Global AI Hackathon)
+🛡️ **Injection-Resistant Inbox Agent** (Nebius × NVIDIA Global AI Hackathon)
 Backend built in Python, FastAPI and PostgreSQL. Cut attack success from 13/15 to 0/15 in real-model tests. Clean OOP design, 264 automated tests.
 
-🌧️ RainPay (PayPal AI Hackathon)
+🌧️ **RainPay** (PayPal AI Hackathon)
 FastAPI app with PayPal Orders and Payouts APIs (sandbox demo) that protects gig workers from rain income loss.
 
-🧩 LeetCode: Solving Problems consistently
+🧩 **LeetCode contest rating:** 1,558
 
-🛠️ Skills: C++, Python, Data Structures & Algorithms, OOP, Operating Systems, SQL, PostgreSQL, FastAPI, REST APIs, Git
+🛠️ **Skills:** C++, Python, Data Structures & Algorithms, OOP, Operating Systems, SQL, PostgreSQL, FastAPI, REST APIs, Git
 
 ☁️ AWS Cloud Practitioner certified
 
@@ -47,24 +47,26 @@ If you are hiring SDE interns, let's connect!
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
+**Backend & Databases**
+
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+
 **AI / ML**
 
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
-[![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)](https://opencv.org/)
 [![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://www.langchain.com/)
-
-**Backend**
-
-[![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 
 **Tools & Platforms**
 
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bhanu101465)
+[![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://aws.amazon.com/)
+[![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://render.com/)
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.linux.org/)
 [![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
 [![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)](https://www.postman.com/)
@@ -82,11 +84,37 @@ If you are hiring SDE interns, let's connect!
 <!-- SECTION E: PROJECTS SHOWCASE -->
 ## 🚀 Featured Projects
 
-### 🛡️ GigShield — AI Parametric Income Insurance
-> Protecting India's gig delivery workers (Amazon Flex, Flipkart Ekart) from income loss due to weather, AQI, curfews & hub closures
+### 🛡️ Injection-Resistant Inbox Agent
+> An AI email agent that can't be tricked by hidden instructions in emails (Nebius × NVIDIA Global AI Hackathon)
 
-- 🤖 **2-of-3 corroboration engine** — cross-checks multiple data sources to prevent fraud
-- ⚡ **Parametric triggers** — automatic payouts based on weather/AQI/curfew conditions
+- 🔒 Attack success cut from **13/15 to 0/15** in real-model tests with NVIDIA Nemotron
+- 🧱 4 protection layers: Sanitizer, Detector, PolicyEngine, EgressChecker (clean OOP, dependency injection)
+- 🗄️ PostgreSQL storage with indexed queries, a `/stats` endpoint and 2-second database timeouts
+- ✅ **264 automated tests** passing
+- **Stack:** `Python` `FastAPI` `PostgreSQL` `Scikit-learn` `NVIDIA Nemotron`
+
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bhanu101465/injection-resistant-inbox-agent)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://injection-resistant-inbox-agent.onrender.com/)
+
+---
+
+### 🌧️ RainPay — Rain Protection for Gig Workers
+> A demo app that pays gig workers when heavy rain stops their work (PayPal AI Hackathon)
+
+- 💳 FastAPI REST endpoints with **PayPal Orders and Payouts APIs** (sandbox demo)
+- 🌦️ XGBoost model trained on 26 years of rainfall data across 8 locations
+- **Stack:** `Python` `FastAPI` `XGBoost` `Pandas`
+
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bhanu101465/RainPay)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://rainpay.onrender.com/)
+
+---
+
+### 🛡️ GigShield — AI Parametric Income Insurance
+> Protecting India's gig delivery workers from income loss due to weather, AQI, curfews & hub closures
+
+- 🤖 **2-of-3 corroboration engine** that cross-checks multiple data sources to prevent fraud
+- ⚡ **Parametric triggers** for automatic payouts based on weather/AQI/curfew conditions
 - 🏆 Built at **Guidewire DEVTrails 2026** hackathon
 - **Stack:** `Python` `Flask` `MySQL` `LangGraph`
 
@@ -94,23 +122,12 @@ If you are hiring SDE interns, let's connect!
 
 ---
 
-### 🎓 Smart Attendance System — Face Recognition ML
-> Automated attendance using machine learning face recognition — no manual roll calls
+### 🎓 Capacitive Proximity Smart Attendance System
+> An attendance system that senses a person's presence with a capacitive sensor, no manual roll calls
 
-- 👁️ **OpenCV** for real-time face detection
-- 📊 **Decision Tree: 62.5% accuracy** vs KNN: 53.1% on real dataset
-- 📁 CSV-based attendance logging
-
-[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bhanu101465)
-
----
-
-### 🍽️ Restaurant Booking AI Agent
-> A conversational multi-agent system that handles restaurant reservations end-to-end
-
-- 🤝 Multi-agent architecture for booking, availability & confirmation
-- 💬 Natural language interface — just describe what you want
-- **Stack:** `Python` `LangChain`
+- 🔌 Arduino UNO with LM358 op-amp for capacitive proximity sensing
+- 🧠 KNN classifier to tell a human from a metal object
+- 📁 CSV-based attendance logging, deployed on Render
 
 [![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bhanu101465)
 
@@ -128,7 +145,7 @@ If you are hiring SDE interns, let's connect!
 <!-- SECTION H: FOOTER -->
 ## 📬 Let's Connect
 
-I'm always open to discussing **ML/AI projects, internship opportunities, or hackathon collabs.**
+I'm always open to discussing **SDE internship opportunities, backend projects, or hackathon collabs.**
 
 <div align="center">
 
