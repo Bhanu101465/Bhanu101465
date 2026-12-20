@@ -25,7 +25,7 @@ Backend built in Python, FastAPI and PostgreSQL. Cut attack success from 13/15 t
 🌧️ **RainPay** (PayPal AI Hackathon)
 FastAPI app with PayPal Orders and Payouts APIs (sandbox demo) that protects gig workers from rain income loss.
 
-🧩 **LeetCode contest rating:** 1,558
+🧩  **LeetCode contest rating:** [1,558](https://leetcode.com/u/bhanuakkireddi/)
 
 🛠️ **Skills:** C++, Python, Data Structures & Algorithms, OOP, Operating Systems, SQL, PostgreSQL, FastAPI, REST APIs, Git
 
@@ -78,7 +78,7 @@ If you are hiring SDE interns, let's connect!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhanu-prakash-akkireddi-970730315/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bhanu101465)
-
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/bhanuakkireddi/)
 ---
 
 <!-- SECTION E: PROJECTS SHOWCASE -->
